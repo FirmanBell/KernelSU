@@ -18,6 +18,7 @@ static char cached_manager_apk_path[DATA_PATH_LEN];
 #define is_kowsu_apk(tgt) extra_manager_apk(tgt, "com.kowx712.supermanager")
 #define is_midorisu_apk(tgt) extra_manager_apk(tgt, "com.midori.supermanager")
 #define is_ksun_apk(tgt) extra_manager_apk(tgt, "com.rifsxd.ksunext")
+#define is_next_apk(tgt) extra_manager_apk(tgt, "id.next.manager")
 #define is_bksu_apk(tgt) extra_manager_apk(tgt, "com.resukisu.resukisu")
 #define is_mambosu_apk(tgt) extra_manager_apk(tgt, "com.rapli.mambosu")
 #define is_finasu_apk(tgt) extra_manager_apk(tgt, "me.yuki.fina")
@@ -25,7 +26,7 @@ static char cached_manager_apk_path[DATA_PATH_LEN];
 #define is_sukisu_apk(tgt) extra_manager_apk(tgt, "com.sukisu.nova")
 #define test_extra_pkgs(tgt) \
 	(is_kowsu_apk(tgt) || is_midorisu_apk(tgt) || \
-	 is_ksun_apk(tgt) || is_bksu_apk(tgt) || \
+	 is_ksun_apk(tgt) || is_next_apk(tgt) || is_bksu_apk(tgt) || \
 	 is_mambosu_apk(tgt) || is_finasu_apk(tgt) || \
 	 is_kazesu_apk(tgt) || is_sukisu_apk(tgt))
 
